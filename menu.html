@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | SaladO Café Nelamangala</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-veggies">
+    <!-- Sticky Top Navigation Bar -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-name">SaladO Café</a>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                &#9776;
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="subscriptions.html">Subscriptions</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact &amp; Location</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Menu Header, Delivery Links & Diet Filter -->
+        <section class="page-banner">
+            <div class="container">
+                <h1>Our Menu</h1>
+                <p>Fresh, nutritious fitness meals alongside comforting Indian and Chinese favorites at SaladO Café. Filter by diet preference below or order through Swiggy and Zomato.</p>
+                <p><strong>Open Daily:</strong> 10:00 AM – 9:30 PM</p>
+                <div class="cta-group">
+                    <a href="https://www.swiggy.com/menu/1345385?source=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Order through Swiggy</a>
+                    <a href="https://zomato.onelink.me/xqzv/w9gihwws" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Order through Zomato</a>
+                </div>
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">Show All</button>
+                    <button type="button" class="filter-btn" data-filter="veg">Veg Only</button>
+                    <button type="button" class="filter-btn" data-filter="non-veg">Non-Veg Only</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 1: Pure Healthy Meal -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Pure Healthy Meal</h2>
+                    <p>High-protein, wholesome meals crafted for clean daily nutrition.</p>
+                </div>
+
+                <!-- Category 1: Signature Salads -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Signature Salads</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-salad.jpeg" alt="Veg Signature Salad">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Crunchy Peanut Salad</span><strong>&#8377;179</strong></li>
+                                <li><span>Paneer Paradise Salad</span><strong>&#8377;199</strong></li>
+                                <li><span>Crispy Mushroom Salad</span><strong>&#8377;179</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-salad.jpeg" alt="Non-Veg Signature Salad">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Smoky Chicken Salad</span><strong>&#8377;199</strong></li>
+                                <li><span>Crunchy Chicken Salad</span><strong>&#8377;219</strong></li>
+                                <li><span>Boiled Egg Salad</span><strong>&#8377;149</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 2: Rice Bowl -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Rice Bowl</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-rice-bowl.jpeg" alt="Veg Mexican Rice Bowl">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Paneer Mexican Rice Bowl</span><strong>&#8377;189</strong></li>
+                                <li><span>Crunchy Paneer Rice Bowl</span><strong>&#8377;199</strong></li>
+                                <li><span>Spicy Soya Rice Bowl</span><strong>&#8377;169</strong></li>
+                                <li><span>Mushroom Rice Bowl</span><strong>&#8377;179</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-ricebowl.jpeg" alt="Non-Veg Chicken Rice Bowl">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Chicken Mexican Rice Bowl</span><strong>&#8377;189</strong></li>
+                                <li><span>Crunchy Chicken Rice Bowl</span><strong>&#8377;209</strong></li>
+                                <li><span>Egg Mexican Rice Bowl</span><strong>&#8377;149</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 3: Wraps -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Wraps</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-wrap.jpeg" alt="Veg Grilled Wrap">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Harvest Wrap</span><strong>&#8377;149</strong></li>
+                                <li><span>Grilled Paneer Wrap</span><strong>&#8377;159</strong></li>
+                                <li><span>Smoky Mushroom Wrap</span><strong>&#8377;139</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-wrap.jpeg" alt="Non-Veg Chicken Wrap">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Grilled Chicken Wrap</span><strong>&#8377;159</strong></li>
+                                <li><span>Crunchy Chicken Wrap</span><strong>&#8377;169</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 4: Sandwich -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Sandwich</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-sandwich.jpeg" alt="Veg Grilled Sandwich">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Veggie Delight Sandwich</span><strong>&#8377;109</strong></li>
+                                <li><span>Royal Paneer Sandwich</span><strong>&#8377;149</strong></li>
+                                <li><span>Smoky Mushroom Sandwich</span><strong>&#8377;139</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-sandwich.jpeg" alt="Non-Veg Chicken Sandwich">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Grilled Chicken Sandwich</span><strong>&#8377;149</strong></li>
+                                <li><span>Crunchy Chicken Sandwich</span><strong>&#8377;159</strong></li>
+                                <li><span>Classic Egg Sandwich</span><strong>&#8377;119</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 5: Burger -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Burger</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-burger.jpeg" alt="Veg Paneer Burger">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Cheesy Veggie Burger</span><strong>&#8377;129</strong></li>
+                                <li><span>Crunchy Paneer Burger</span><strong>&#8377;149</strong></li>
+                                <li><span>Grilled Paneer Burger</span><strong>&#8377;139</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-burger.jpeg" alt="Non-Veg Chicken Burger">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Crunchy Chicken Burger</span><strong>&#8377;149</strong></li>
+                                <li><span>Grilled Cheesy Chicken Burger</span><strong>&#8377;139</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 6: Classic Salad (Veg Only) -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Classic Salad</h3>
+                    <div class="dual-diet-grid single-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/classic-salad.jpeg" alt="Classic Sprouts and Channa Salad">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Classic Sprouts Salad</span><strong>&#8377;119</strong></li>
+                                <li><span>Boiled Channa Salad</span><strong>&#8377;129</strong></li>
+                                <li><span>Boiled Moong Salad</span><strong>&#8377;139</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 2: Pure Comfort Menu -->
+        <section class="section section-greenery">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Pure Comfort Menu</h2>
+                    <p>Popular local Indian &amp; Indo-Chinese favorites prepared fresh to order.</p>
+                </div>
+
+                <!-- Category 7: Starters -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Starters</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-starters.jpeg" alt="Veg Manchurian and Paneer Chilli">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Paneer Chilli</span><strong>&#8377;149</strong></li>
+                                <li><span>Gobi Manchurian</span><strong>&#8377;99</strong></li>
+                                <li><span>Mushroom Manchurian</span><strong>&#8377;129</strong></li>
+                                <li><span>Baby Corn Pepper Dry</span><strong>&#8377;119</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-starters.jpeg" alt="Chicken Lollipop and Crispy Wings">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Chicken Lollipop</span><strong>&#8377;199</strong></li>
+                                <li><span>Chicken Manchurian</span><strong>&#8377;149</strong></li>
+                                <li><span>Egg Manchurian</span><strong>&#8377;129</strong></li>
+                                <li><span>Crunchy Chicken Wings (4 pcs / 8 pcs)</span><strong>&#8377;169 / &#8377;299</strong></li>
+                                <li><span>Crunchy Lollipop (4 pcs / 8 pcs)</span><strong>&#8377;189 / &#8377;299</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 8: Fried Rice -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Fried Rice</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-friedrice.jpeg" alt="Veg Fried Rice">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Veg Fried Rice</span><strong>&#8377;89</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-friedrice.jpeg" alt="Chicken and Egg Fried Rice">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Chicken Fried Rice</span><strong>&#8377;119</strong></li>
+                                <li><span>Egg Fried Rice</span><strong>&#8377;99</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 9: Noodles -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Noodles</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-noodles.jpeg" alt="Veg Noodles">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Veg Noodles</span><strong>&#8377;99</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-noodles.jpeg" alt="Egg and Chicken Noodles">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Egg Noodles</span><strong>&#8377;109</strong></li>
+                                <li><span>Chicken Noodles</span><strong>&#8377;129</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 10: BBQ Shawarma -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">BBQ Shawarma</h3>
+                    <div class="dual-diet-grid">
+                        <article class="diet-column" data-diet="veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/veg-shawarma.jpeg" alt="Peri Peri Paneer Shawarma">
+                                <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Peri Peri Paneer Shawarma</span><strong>&#8377;109</strong></li>
+                            </ul>
+                        </article>
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/non-veg-shawarma.jpeg" alt="BBQ Chicken Shawarma">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Peri Peri Shawarma (Regular / Only Meat)</span><strong>&#8377;99 / &#8377;119</strong></li>
+                                <li><span>Magic Masala Shawarma (Regular / Only Meat)</span><strong>&#8377;119 / &#8377;149</strong></li>
+                                <li><span>Chilli Garlic Shawarma (Regular / Only Meat)</span><strong>&#8377;119 / &#8377;149</strong></li>
+                                <li><span>Arabic Shawarma (Regular / Only Meat)</span><strong>&#8377;129 / &#8377;169</strong></li>
+                                <li><span>Crispy Chicken Shawarma</span><strong>&#8377;139</strong></li>
+                                <li><span>Salad O Special Jumbo Shawarma</span><strong>&#8377;199</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 11: Egg Special (Non-Veg) -->
+                <div class="menu-category-block">
+                    <h3 class="category-title">Egg Special</h3>
+                    <div class="dual-diet-grid single-diet-grid">
+                        <article class="diet-column" data-diet="non-veg">
+                            <div class="category-img-wrap">
+                                <img src="./images/egg-special.jpeg" alt="Omelette and Boiled Egg Masala">
+                                <span class="diet-badge badge-nonveg"><span class="dot-nonveg"></span> NON-VEG</span>
+                            </div>
+                            <ul class="price-list">
+                                <li><span>Omelette (Half Boil / Full Boil)</span><strong>&#8377;29 / &#8377;59</strong></li>
+                                <li><span>Boiled Egg Masala</span><strong>&#8377;69</strong></li>
+                                <li><span>Bread Omelette</span><strong>&#8377;79</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 3: Shakes, Smoothies & Cold Pressed Juices -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Protein Shakes, Smoothies &amp; Cold Pressed Juices</h2>
+                    <p>Zero-sugar juices, creamy thick shakes, and post-workout protein blends.</p>
+                </div>
+
+                <div class="drinks-grid">
+                    <!-- Protein Shakes -->
+                    <article class="diet-column" data-diet="veg">
+                        <h3 class="category-title">Protein Shakes</h3>
+                        <div class="category-img-wrap">
+                            <img src="./images/protein-shakes.jpeg" alt="Classic PB and Banana Power Shake">
+                            <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                        </div>
+                        <ul class="price-list">
+                            <li><span>Classic PB &amp; Banana Power Shake</span><strong>&#8377;149</strong></li>
+                        </ul>
+                    </article>
+
+                    <!-- Thick Shakes -->
+                    <article class="diet-column" data-diet="veg">
+                        <h3 class="category-title">Thick Shakes</h3>
+                        <div class="category-img-wrap">
+                            <img src="./images/thick-shakes.jpeg" alt="Apple and Avocado Thick Shakes">
+                            <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                        </div>
+                        <ul class="price-list">
+                            <li><span>Apple Thick Shake</span><strong>&#8377;99</strong></li>
+                            <li><span>Avocado Thick Shake</span><strong>&#8377;119</strong></li>
+                        </ul>
+                    </article>
+
+                    <!-- Smoothies (Zero Sugar) -->
+                    <article class="diet-column" data-diet="veg">
+                        <h3 class="category-title">Smoothies (Zero Sugar)</h3>
+                        <div class="category-img-wrap">
+                            <img src="./images/smoothies.jpeg" alt="Salado Café Zero Sugar Smoothies">
+                            <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                        </div>
+                        <ul class="price-list">
+                            <li><span>Banana Smoothie</span><strong>&#8377;99</strong></li>
+                            <li><span>Peanut Butter Banana Smoothie</span><strong>&#8377;99</strong></li>
+                            <li><span>Mango Smoothie <em>(Seasonal — Mango Season Only)</em></span><strong>&#8377;119</strong></li>
+                        </ul>
+                    </article>
+
+                    <!-- Cold Pressed Juices (Zero Sugar) -->
+                    <article class="diet-column" data-diet="veg">
+                        <h3 class="category-title">Cold Pressed Juices (Zero Sugar)</h3>
+                        <div class="category-img-wrap">
+                            <img src="./images/cold-pressed-juice.jpeg" alt="Fresh Cold Pressed Juices">
+                            <span class="diet-badge badge-veg"><span class="dot-veg"></span> VEG</span>
+                        </div>
+                        <ul class="price-list">
+                            <li><span>ABC Juice</span><strong>&#8377;89</strong></li>
+                            <li><span>ABCO Juice</span><strong>&#8377;99</strong></li>
+                            <li><span>Watermelon Juice</span><strong>&#8377;59</strong></li>
+                            <li><span>Pineapple Juice</span><strong>&#8377;79</strong></li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Availability Notice -->
+                <div class="notice-box">
+                    <p><strong>Menu Availability Note:</strong> Mango Smoothie is available exclusively during mango season. Pizzas, Mixed Fruit Juice, Cafe Mocha Muscle Builder, Muskmelon Thick Shake, and hot/regular beverages are currently unavailable.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3 class="footer-title">SaladO Café</h3>
+                <p>Nelamangala franchise serving fresh, nutritious fitness meals and local comfort food.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="subscriptions.html">Subscriptions</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact &amp; Location</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Hours &amp; Contact</h4>
+                <p>Open Daily: 10:00 AM – 9:30 PM</p>
+                <p>Phone: <a href="tel:9902257123">9902257123</a> / <a href="tel:9591845123">9591845123</a></p>
+                <p>Location: Nelamangala, Karnataka</p>
+                <p class="social">Social: <a href="https://www.instagram.com/salado_cafe_nelamangala?fqnt=MWpmZjY5cTcyYXR3Mw==" target="_blank" rel="noopener noreferrer">Instagram (@salado_cafe_nelamangala)</a></p>
+                <p class="social">Google Ratings: <a href="https://www.google.com/search?q=salado+cafe+nelamangala&rlz=1C1GCEA_enIN1239IN1240&oq=salado+cafe+&gs_lcrp=EgZjaHJvbWUqCAgAEEUYJxg7MggIABBFGCcYOzIGCAEQRRg5MgcIAhAAGIAEMgcIAxAAGIAEMg0IBBAuGK8BGMcBGIAEMg0IBRAuGK8BGMcBGIAEMgwIBhAAGBQYhwIYgAQyBwgHEAAYgAQyBwgIEAAYgAQyBwgJEAAYgATSAQk2NDY4ajBqMTWoAgiwAgHxBQ_AXmHilFpe8QUPwF5h4pRaXg&sourceid=chrome&source=chrome.rb&ie=UTF-8#lrd=0x3bae2537f5b0e2c5:0x26daede27094faa1,3,,,," target="_blank" rel="noopener noreferrer">Rate &amp; Review Us on Google</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SaladO Café, Nelamangala. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
